@@ -1,0 +1,9 @@
+edubridge-frontend/node_modules/
+edubridge-backend/target/
+edubridge-backend/mvn_dist/
+node_modules/
+target/
+mvn_dist/
+.env
+uploads/
+*.log
